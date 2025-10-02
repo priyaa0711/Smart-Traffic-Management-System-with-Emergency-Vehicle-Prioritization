@@ -1,0 +1,59 @@
+ {
+    "confidence_threshold": 0.5,
+    "nms_threshold": 0.4,
+    "emergency_colors": {
+        "red_hsv_ranges": [
+            [
+                [
+                    0,
+                    100,
+                    100
+                ],
+                [
+                    10,
+                    255,
+                    255
+                ]
+            ],
+            [
+                [
+                    170,
+                    100,
+                    100
+                ],
+                [
+                    180,
+                    255,
+                    255
+                ]
+            ]
+        ],
+        "blue_hsv_range": [
+            [
+                100,
+                100,
+                100
+            ],
+            [
+                130,
+                255,
+                255
+            ]
+        ],
+        "emergency_color_threshold": 0.02
+    },
+    "vehicle_size_threshold": 0.05,
+    "model_paths": [
+        "best.pt",
+        "emergency_model_colab_v1/weights/best.pt",
+        "models/best.pt",
+        "trained_models/best.pt",
+        "runs/detect/train/weights/best.pt"
+    ],
+    "heuristic_settings": {
+        "color_weight": 0.6,
+        "size_weight": 0.3,
+        "shape_weight": 0.1,
+        "minimum_score": 0.5
+    }
+}
